@@ -1,0 +1,8 @@
+{
+  "name": "Remix Helper App Mobile",
+  "description": "Android-ready mobile workspace and multichat PWA for Helper App operators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
